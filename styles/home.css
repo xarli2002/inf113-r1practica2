@@ -1,0 +1,32 @@
+.fondo {
+  background-image: url("../imagenes/personas-que-trabajan-oficina-computadoras-mujer-que-trabaja-computadora_896360-332.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 100px 20px; 
+  color: white; 
+  text-align: center;
+}
+.encuentra-el-trabajo{
+    
+}
+.porque{
+    color: white;
+    text-align: center;
+}
+.cajitas{
+    color: white;
+    display:flex ;
+    background-color: ;
+    gap: 20px;
+    justify-content: space-between;
+
+}
+.cajita{
+    background-color:#455365;
+    
+}
+.pie{
+    color: white;
+    text-align: center;
+}

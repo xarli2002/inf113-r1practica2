@@ -1,0 +1,54 @@
+.encuentra-trabajo{
+    color: white;
+    text-align: center;
+}
+.busca-trabajos{
+    width: 500px;
+    
+}
+.tec-ubi{
+    
+    display: flex;
+}
+.resul{
+    color: white;
+}
+.margen-grande{
+    margin-bottom: 40px;
+}
+.margen{
+    background-color:#10171d;
+    color: white;
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 20px;
+    transition: var(--transition);
+    border-left: 4px solid transparent;
+}
+.aline{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.moverbuton{
+    padding: 6px 12px;       /* Espacio interno mínimo para que se vea bien */
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-block;   /* Asegura que no se expanda al 100% */
+  width: auto;  
+}
+.lista-bajo{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 60px;
+    
+
+}
+
+

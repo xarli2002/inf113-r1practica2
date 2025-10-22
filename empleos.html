@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/empleos.css">
+</head>
+<body>
+    <header>
+        <nav class="navi">
+            <div class="devjobs">
+                <img src="imagenes/8340851d-6d4a-4ca7-97ad-b1e38c175304-icon.png" class="logodevi">
+                <h2 class="devi">Devjobs</h2>
+            </div>
+            <div class="enlaces">
+                <a href="index.html">Buscar</a>
+                <a href="empleos.html">Empleos</a>
+                <a href="#">Empresas</a>
+                <a href="#">Salarios</a>                
+            </div>
+            <div class="botones-usuario">
+                 <input type="button" value="Publicar un empleo"class="publicar publicar-enpleo">
+            <input type="button" value="Ortiz Baltazar Carlos Andres"class="publicar nombre">
+            <img src="imagenes/Imagen de WhatsApp 2025-10-19 a las 03.16.29_be666c79.jpg" class="foto-perfil">
+            </div>
+        </nav>
+     </header>    
+        <main>
+            <div class="encuentra-trabajo">
+                <h2>Encuentra tu proximo trabajo</h2>
+                <p>Explora miles de oportunidades en el sector tecnologico</p>
+            </div>
+            <div class="bsq">
+                <input type="text" placeholder="Busca trabajos,empresas o hibilidades" class="busca-trabajos">
+            </div>
+            <div class="tec-ubi">
+                <div>
+                <label for="tecnologia"></label>
+                <select id="tecnologia">
+                    <option >Tecnologia</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="python">Python</option>
+                    <option value="java">Java</option>
+                    <option value="react">React</option>
+                </select>
+                </div>
+                <div>
+                    <label for="ubicacion"></label>
+                    <select id="ubicacion">
+                        <option>ubicacion</option>
+                        <option>Bolivia</option>
+                        <option>chile</opcion>
+                        <option>Peru</opcion>
+                        <option>argentina</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="tipo-de-contrato"></label>
+                    <select>
+                        <option>Tipo de contrato</option>
+                        <option>tiempo completo</option>
+                        <option>medio tiempo</option>
+                    </select>
+                </div> 
+                <div>
+                    <label for="Nivel-de-experiencia"></label>
+                    <select>
+                        <option>Nivel de experiencia</option>
+                        <option>jubior</option>
+                        <option>senior</option>
+                    </select>
+                </div>   
+            </div>
+            
+                <h2 class="resul">Resultados de la busqueda</h2>
+        <div class="marge-grande">
+            <div class="margen">
+                <div class="aline">
+                    <div >
+                        <h3>Ingeniero de Software</h3>
+                        <p>Tech Solutions Inc. | Remote</p>
+                    </div>
+                    
+                    <button onclick="window.location.href='detalle-empleos.html'" class="moverbuton">Aplicar</button>
+                </div>
+                <p>
+                    Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos en JavaScript, React y Node.js. El candidato ideal debe ser capaz de trabajar en equipo y tener buenas habilidades de comunicación.
+                </p>
+            </div>
+            <div class="margen">
+                <div class="aline">
+                    <div>
+                        <h3>Analista de Datos</h3>
+                        <p>Data Driven Co. | Ciudad de México</p>
+                    </div>
+                    <button class="moverbuton">Aplicar</button>
+                </div>
+                <p>
+                    Estamos buscando un analista de datos con experiencia en el manejo de grandes conjuntos de datos y herramientas de visualización. Se requiere conocimiento en SQL, Python y Tableau.
+                </p>
+            </div>
+
+            <div class="margen">
+                <div class="aline">
+                    <div>
+                        <h3>Desarrollador de Aplicaciones Móviles</h3>
+                        <p>Mobile Apps Ltd. | Guadalajara</p>
+                    </div>
+                    <button class="moverbuton">Aplicar</button>
+                </div>
+                <p>
+                    Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimientos en Swift, Kotlin y el desarrollo de interfaces de usuario.
+                </p>
+            </div>
+            <div class="margen">
+                <div class="aline">
+                    <div>
+                        <h3>Ingeniero de DevOps</h3>
+                        <p>Cloud Services SA | Remote</p>
+                    </div>
+                    <button class="moverbuton">Aplicar</button>
+                </div>
+                <p>
+                    Estamos buscando un ingeniero de DevOps con experiencia en la gestión de infraestructuras en la nube, automatización de procesos y herramientas de integración continua. Se requiere conocimiento en AWS, Azure o GCP.
+                </p>
+            </div>
+        </div>
+    
+        <div class="lista-bajo">
+            <a href="#">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">5</a>
+        </div>
+
+        </main>
+    </header>
+</body>
+</html>

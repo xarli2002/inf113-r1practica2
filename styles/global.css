@@ -1,0 +1,54 @@
+body{
+    background-color:#10171d;;
+}
+.navi{
+    display: flex;
+    gap:20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.devjobs{
+    display: flex;
+}
+.logodevi{
+    height: 70px;
+    width: 60px;
+}
+.devi{
+    color: white;
+}
+.enlaces a {
+    color: white;
+    text-decoration: none;
+}
+.enlaces{
+    display: flex;
+    align-items: center; 
+    gap: 10px;   
+}
+.botones-usuario{
+    display: flex;
+    gap: 10px;
+}
+.publicar{
+    height: 30px;
+    border-radius:8px;
+}
+.publicar-enpleo{
+    background-color:#0e2a44;
+    color:#1075db;
+    
+}
+.nombre{
+    background-color:#455365 ;
+    color:white ;
+
+}
+.foto-perfil{
+    height: 30px;
+    border-radius: 50%;
+}
+    
+
+
+    
